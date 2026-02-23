@@ -1,0 +1,277 @@
+:root {
+    --bg-dark: #131313;
+    --bg-black: #000000;
+    --accent-gold: #E3B873;
+    --text-light: #FFFFFF;
+    --text-muted: rgba(255, 255, 255, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    min-height: 100vh;
+}
+
+.completed-projects {
+    min-height: 100vh;
+    padding: 107px 134px 124px;
+}
+
+.slider-container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.slider-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 60px;
+    margin-bottom: 45px;
+}
+
+.nav-link {
+    background: none;
+    border: none;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    line-height: 19px;
+    color: var(--text-muted);
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--text-light);
+}
+
+.nav-link.active {
+    color: var(--accent-gold);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--accent-gold);
+}
+
+.slider-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.slider-info {
+    padding-top: 0;
+}
+
+.section-title {
+    font-family: 'Yeseva One', serif;
+    font-size: 27px;
+    line-height: 37px;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: -0.07em;
+    margin-bottom: 34px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 92px;
+    height: 1px;
+    background-color: var(--accent-gold);
+    margin-top: 12px;
+}
+
+.section-description {
+    font-size: 14px;
+    line-height: 27px;
+    color: var(--text-light);
+    margin-bottom: 42px;
+    max-width: 442px;
+}
+
+.project-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px 60px;
+    margin-bottom: 80px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.detail-item-city .detail-value {
+    display: block;
+}
+
+.detail-label {
+    font-size: 14px;
+    line-height: 19px;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+}
+
+.detail-value {
+    font-size: 13px;
+    line-height: 21px;
+    color: var(--text-light);
+}
+
+.slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.control-arrow {
+    background: none;
+    border: none;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 0;
+    transition: opacity 0.3s ease;
+}
+
+.control-arrow:hover {
+    opacity: 0.7;
+}
+
+.control-arrow svg {
+    display: block;
+}
+
+.slider-dots {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot:hover {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.dot.active {
+    background-color: var(--text-light);
+}
+
+.slider-gallery {
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-track {
+    position: relative;
+    width: 100%;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 1200px) {
+    .completed-projects {
+        padding: 80px 50px 80px;
+    }
+
+    .slider-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .completed-projects {
+        padding: 50px 20px 60px;
+    }
+
+    .slider-nav {
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .slider-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .slider-info {
+        order: 2;
+    }
+
+    .slider-gallery {
+        order: 1;
+    }
+
+    .section-title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    .section-description {
+        margin-bottom: 30px;
+    }
+
+    .project-details {
+        margin-bottom: 40px;
+        gap: 20px 30px;
+    }
+
+    .slider-controls {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Projects — Слайдер</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <section class="completed-projects">
+        <div class="slider-container">
+            <nav class="slider-nav">
+                <button class="nav-link active" data-slide="0">Rostov-on-Don, Admiral</button>
+                <button class="nav-link" data-slide="1">Sochi Thieves</button>
+                <button class="nav-link" data-slide="2">Rostov-on-Don Patriotic</button>
+            </nav>
+
+            <div class="slider-content">
+                <div class="slider-info">
+                    <h2 class="section-title">Completed Projects</h2>
+                    <p class="section-description">
+                        Only a small part of the work performed by our company is presented on the site. 
+                        For 14 years on in the construction market we have made happy more than 1000 families.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item detail-item-city">
+                            <span class="detail-label">City:</span>
+                            <span class="detail-value" data-field="city1">Rostov-on-Don</span>
+                            <span class="detail-value" data-field="city2">LCD Admiral</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Apartment area:</span>
+                            <span class="detail-value" data-field="area">81 m2</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Repair time:</span>
+                            <span class="detail-value" data-field="time">3.5 months</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Repair cost:</span>
+                            <span class="detail-value" data-field="cost">Upon request</span>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="control-arrow control-next" aria-label="Следующий слайд">
+                            <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M42 7H0M0 7L7 1M0 7L7 13" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <div class="slider-dots"></div>
+                        <button class="control-arrow control-prev" aria-label="Предыдущий слайд">
+                            <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 7H42M42 7L35 1M42 7L35 13" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="slider-gallery">
+                    <div class="slider-track">
+                        <div class="slide active">
+                            <img src="img/img1.png" alt="Rostov-on-Don Admiral interior">
+                        </div>
+                        <div class="slide">
+                            <img src="img/img2.png" alt="Sochi Thieves interior">
+                        </div>
+                        <div class="slide">
+                            <img src="img/img3.png" alt="Rostov-on-Don Patriotic interior">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
